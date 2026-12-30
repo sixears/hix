@@ -21,18 +21,18 @@ import Base1T
 
 -- aeson-plus --------------------------
 
-import Data.Aeson.Error ( AsAesonError )
+import Data.Aeson.Error  ( AsAesonError )
 
 -- base --------------------------------
 
-import Data.Foldable      ( concat )
-import Data.List          ( intersect, sort, sortOn )
-import Data.List.NonEmpty ( nonEmpty )
-import Data.Tuple         ( swap, uncurry )
+import Data.Foldable       ( concat )
+import Data.List           ( intersect, sort, sortOn )
+import Data.List.NonEmpty  ( nonEmpty )
+import Data.Tuple          ( swap, uncurry )
 
 -- columnify ---------------------------
 
-import Text.Columnify ( Justify(JustifyLeft, JustifyRight), columnify )
+import Text.Columnify  ( Justify(JustifyLeft, JustifyRight), columnify )
 
 -- containers --------------------------
 
@@ -40,66 +40,66 @@ import Data.Map.Strict qualified as Map
 
 -- fpath -------------------------------
 
-import FPath.Error.FPathError ( AsFPathError )
+import FPath.Error.FPathError  ( AsFPathError )
 
 -- lens --------------------------------
 
-import Control.Lens.Getter ( view )
-import Control.Lens.Tuple  ( _1 )
+import Control.Lens.Getter  ( view )
+import Control.Lens.Tuple   ( _1 )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus  ( Log )
 
 -- logging-effect ----------------------
 
-import Control.Monad.Log ( LoggingT, MonadLog, Severity(Notice) )
+import Control.Monad.Log  ( LoggingT, MonadLog, Severity(Notice) )
 
 -- mockio ------------------------------
 
-import MockIO        ( noMock )
-import MockIO.DoMock ( DoMock, HasDoMock )
+import MockIO         ( noMock )
+import MockIO.DoMock  ( DoMock, HasDoMock )
 
 -- mockio-log --------------------------
 
-import MockIO.Log             ( MockIOClass )
-import MockIO.Log.MonadReader ( debug, info )
+import MockIO.Log              ( MockIOClass )
+import MockIO.Log.MonadReader  ( debug, info )
 
 -- monaderror-io -----------------------
 
-import MonadError.IO.Error ( throwUserError )
+import MonadError.IO.Error  ( throwUserError )
 
 -- monadio-plus ------------------------
 
-import MonadIO                       ( say )
-import MonadIO.Base                  ( getArgs )
-import MonadIO.Error.CreateProcError ( AsCreateProcError )
-import MonadIO.Error.ProcExitError   ( AsProcExitError )
+import MonadIO                        ( say )
+import MonadIO.Base                   ( getArgs )
+import MonadIO.Error.CreateProcError  ( AsCreateProcError )
+import MonadIO.Error.ProcExitError    ( AsProcExitError )
 
 -- mtl ---------------------------------
 
-import Control.Monad.Reader ( MonadReader, runReaderT )
+import Control.Monad.Reader  ( MonadReader, runReaderT )
 
 -- optparse-applicative ----------------
 
-import Options.Applicative.Help.Pretty ( Doc, emptyDoc, vcat )
+import Options.Applicative.Help.Pretty  ( Doc, emptyDoc, vcat )
 
 -- stdmain -----------------------------
 
-import StdMain            ( stdMain )
-import StdMain.UsageError ( AsUsageError, throwUsageT )
+import StdMain             ( stdMain )
+import StdMain.UsageError  ( AsUsageError, throwUsageT )
 
 -- text --------------------------------
 
-import Data.Text ( intercalate )
+import Data.Text  ( intercalate )
 
 -- textual-plus ------------------------
 
-import TextualPlus.Error.TextualParseError ( AsTextualParseError )
+import TextualPlus.Error.TextualParseError  ( AsTextualParseError )
 
 -- tuple-plus --------------------------
 
-import Data.TuplePlus ( tupleToList )
+import Data.TuplePlus  ( tupleToList )
 
 ------------------------------------------------------------
 --                     local imports                      --

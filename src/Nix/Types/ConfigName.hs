@@ -12,7 +12,7 @@ import Data.Ord ( Ord(compare) )
 
 -- fpath -------------------------------
 
-import FPath.Parseable     ( __parse'__ )
+import FPath.Parseable     ( __parseS__ )
 import FPath.PathComponent ( PathComponent, pc )
 
 -- parsers -----------------------------
@@ -40,7 +40,7 @@ instance Ord ConfigName where
 
 instance TextualPlus ConfigName where
   textual' = let parse_text = (:) ⊳ lower ⊵ many (choice [lower,digit,char '-'])
-             in  ConfigName ∘ __parse'__ ⊳ parse_text
+             in  ConfigName ∘ __parseS__ ⊳ parse_text
 
 instance ToBriefText ConfigName where
   toT (ConfigName c) = toText c

@@ -56,7 +56,7 @@ import Control.Lens.At ( at )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus ( Log )
 
 -- logging-effect ----------------------
 

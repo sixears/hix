@@ -31,7 +31,7 @@ import FPath.Error.FPathError ( AsFPathError )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus ( Log )
 
 -- logging-effect ----------------------
 

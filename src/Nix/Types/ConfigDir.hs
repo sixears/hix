@@ -37,7 +37,7 @@ import FPath.ToDir            ( ToDir(toDir) )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus  ( Log )
 
 -- logging-effect ----------------------
 

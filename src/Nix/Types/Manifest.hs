@@ -20,17 +20,17 @@ import Base1T
 
 import Data.Aeson.KeyMap qualified as KeyMap
 
-import Data.Aeson       ( FromJSON(parseJSON), Value(Array, Object),
-                          eitherDecodeStrict', (.:) )
-import Data.Aeson.Types ( Parser, toJSON, typeMismatch, withObject, withText )
+import Data.Aeson        ( FromJSON(parseJSON), Value(Array, Object),
+                           eitherDecodeStrict', (.:) )
+import Data.Aeson.Types  ( Parser, toJSON, typeMismatch, withObject, withText )
 
 -- base --------------------------------
 
 import Data.String qualified as S
 
-import Control.Monad.Fail ( fail )
-import Data.Maybe         ( catMaybes )
-import GHC.Generics       ( Generic )
+import Control.Monad.Fail  ( fail )
+import Data.Maybe          ( catMaybes )
+import GHC.Generics        ( Generic )
 
 -- containers --------------------------
 
@@ -38,41 +38,41 @@ import Data.Map.Lazy qualified as Map
 
 -- data-textual ------------------------
 
-import Data.Textual ( Parsed(Malformed, Parsed) )
+import Data.Textual  ( Parsed(Malformed, Parsed) )
 
 -- fpath -------------------------------
 
-import FPath.AbsDir  ( AbsDir )
-import FPath.AbsFile ( AbsFile )
+import FPath.AbsDir   ( AbsDir )
+import FPath.AbsFile  ( AbsFile )
 
 -- lens --------------------------------
 
-import Control.Lens.Getter ( view )
+import Control.Lens.Getter  ( view )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus  ( Log )
 
 -- logging-effect ----------------------
 
-import Control.Monad.Log ( MonadLog, Severity )
+import Control.Monad.Log  ( MonadLog, Severity )
 
 -- mockio ------------------------------
 
-import MockIO ( DoMock )
+import MockIO  ( DoMock )
 
 -- mockio-log --------------------------
 
-import MockIO.IOClass ( HasIOClass )
-import MockIO.Log     ( HasDoMock )
+import MockIO.IOClass  ( HasIOClass )
+import MockIO.Log      ( HasDoMock )
 
 -- mockio-plus -------------------------
 
-import MockIO.OpenFile ( readFile )
+import MockIO.OpenFile  ( readFile )
 
 -- mtl ---------------------------------
 
-import Control.Monad.Reader ( MonadReader, ask )
+import Control.Monad.Reader  ( MonadReader, ask )
 
 -- text --------------------------------
 
@@ -84,9 +84,9 @@ import Text.Printer qualified as P
 
 -- textual-plus ------------------------
 
-import TextualPlus                         ( parseText, tparse )
-import TextualPlus.Error.TextualParseError ( AsTextualParseError,
-                                             TextualParseError )
+import TextualPlus                          ( parseText, tparse )
+import TextualPlus.Error.TextualParseError  ( AsTextualParseError
+                                            , TextualParseError )
 
 ------------------------------------------------------------
 --                     local imports                      --

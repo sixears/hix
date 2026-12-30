@@ -12,56 +12,56 @@ import System.IO  ( hPutStrLn, stderr )
 
 -- fpath -------------------------------
 
-import FPath.Error.FPathError ( AsFPathError )
+import FPath.Error.FPathError  ( AsFPathError )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus  ( Log )
 
 -- logging-effect ----------------------
 
-import Control.Monad.Log ( LoggingT, Severity(Informational) )
+import Control.Monad.Log  ( LoggingT, Severity(Informational) )
 
 -- mockio ------------------------------
 
-import MockIO.DoMock ( DoMock(NoMock) )
+import MockIO.DoMock  ( DoMock(NoMock) )
 
 -- mockio-log --------------------------
 
-import MockIO.MockIOClass ( MockIOClass )
+import MockIO.MockIOClass  ( MockIOClass )
 
 -- monadio-plus ------------------------
 
-import MonadIO.Base ( getArgs )
+import MonadIO.Base  ( getArgs )
 
 -- mtl ---------------------------------
 
-import Control.Monad.Reader ( runReaderT )
+import Control.Monad.Reader  ( runReaderT )
 
 -- optparse-applicative ----------------
 
-import Options.Applicative.Builder ( flag, help, long, metavar, short,
-                                     strArgument )
-import Options.Applicative.Types   ( Parser )
+import Options.Applicative.Builder  ( flag, help, long, metavar, short
+                                    , strArgument )
+import Options.Applicative.Types    ( Parser )
 
 -- parsers -----------------------------
 
-import Text.Parser.Combinators ( optional )
+import Text.Parser.Combinators  ( optional )
 
 -- stdmain -----------------------------
 
-import StdMain            ( stdMainNoDR )
-import StdMain.UsageError ( AsUsageError, UsageFPIOTPError )
+import StdMain             ( stdMainNoDR )
+import StdMain.UsageError  ( AsUsageError, UsageFPIOTPError )
 
 -- text --------------------------------
 
-import Data.Text    ( intercalate, pack )
-import Data.Text.IO ( putStrLn )
+import Data.Text     ( intercalate, pack )
+import Data.Text.IO  ( putStrLn )
 
 -- textual-plus ------------------------
 
-import TextualPlus.Error.TextualParseError ( AsTextualParseError,
-                                             TextualParseError )
+import TextualPlus.Error.TextualParseError  ( AsTextualParseError
+                                            , TextualParseError )
 
 ------------------------------------------------------------
 --                     local imports                      --

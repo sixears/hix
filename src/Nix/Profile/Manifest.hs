@@ -32,7 +32,7 @@ import Control.Lens.Tuple  ( _1 )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus ( Log )
 
 -- logging-effect ----------------------
 
